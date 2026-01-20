@@ -1,0 +1,8 @@
+<resources>
+
+    <style name="Theme.SortyxTV"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+</resources>

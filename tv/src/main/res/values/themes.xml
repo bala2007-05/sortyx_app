@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.SortyxApp" parent="@style/Theme.Leanback" />
+</resources>
